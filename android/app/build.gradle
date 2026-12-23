@@ -20,12 +20,12 @@ if (keystorePropertiesFile.exists()) {
 
 android {
     namespace "com.flutter.fuel.petrolin"
-    compileSdk 36
+    compileSdk 37
     ndkVersion flutter.ndkVersion
 
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_21
-        targetCompatibility JavaVersion.VERSION_21
+        sourceCompatibility JavaVersion.VERSION_25
+        targetCompatibility JavaVersion.VERSION_25
     }
 
     sourceSets {
@@ -35,7 +35,7 @@ android {
     defaultConfig {
         applicationId "com.flutter.fuel.petrolin"
         minSdkVersion 29
-        targetSdkVersion 36
+        targetSdkVersion 37
         versionCode 8
         versionName '3.0.3'
     }

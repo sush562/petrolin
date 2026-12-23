@@ -3,7 +3,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:petrolin/presentation/view/add_fuel_details.dart';
 import 'package:petrolin/presentation/view/fuel_entry_list.dart';
 import 'package:petrolin/presentation/view/info.dart';
-import 'package:petrolin/presentation/view/weather_widget.dart';
 import 'package:petrolin/presentation/viewmodel/home_viewmodel.dart';
 import 'package:petrolin/ui/text.dart';
 
@@ -62,8 +61,6 @@ class HomeScreen extends ConsumerWidget {
                   child: textSmall('View Fuel Fill List', context),
                 ),
               ),
-              const SizedBox(height: 16),
-              const WeatherWidget(),
             ],
           ),
         ),
