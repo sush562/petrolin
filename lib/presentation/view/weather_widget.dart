@@ -7,6 +7,7 @@ import 'package:petrolin/domain/utility/location_utility.dart';
 import 'package:petrolin/presentation/viewmodel/weather_viewmodel.dart';
 import 'package:petrolin/ui/text.dart';
 
+@Deprecated('Not needed anymore')
 class WeatherWidget extends ConsumerStatefulWidget {
   const WeatherWidget({super.key});
 
