@@ -1,7 +1,7 @@
 name: petrolin
 description: 'A new Flutter project.'
 publish_to: 'none'
-version: 3.0.3+8
+version: 3.0.4+9
 
 environment:
   sdk: '>=3.3.3 <4.0.0'
